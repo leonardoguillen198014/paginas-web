@@ -37,13 +37,13 @@ Recomendación: fotos en .jpg, de unos 1600 px de ancho y menos de 1 MB.
    (por ejemplo `porv6.jpg`). Vas a ver algo así:
 
    ```
-   ["img/p/porv6.jpg","Cocina"]
+   ["img/p/porv6.jpg", "Cocina"]
    ```
 
 3. Justo después, agrega tu foto con el **mismo formato**, separada por una coma:
 
    ```
-   ["img/p/porv6.jpg","Cocina"],["img/p/porv8.jpg","Sala terminada"]
+   ["img/p/porv6.jpg", "Cocina"], ["img/p/porv8.jpg", "Sala terminada"]
    ```
 
    - Respeta las comillas `"`, los corchetes `[ ]` y la coma `,` entre fotos.
@@ -63,7 +63,7 @@ y regresa a la versión anterior, o simplemente vuelve a abrir el archivo y corr
 3. En `index.html` busca `"vid":` dentro del proyecto y agrega:
 
    ```
-   ["img/v/obra1.mp4","img/v/obra1.jpg","Colado de losa"]
+   ["img/v/obra1.mp4", "img/v/obra1.jpg", "Colado de losa"]
    ```
 
    separado por coma de los otros videos.
